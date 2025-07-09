@@ -83,6 +83,9 @@
 - 파워 서플라이
   - [예시 제품 링크](https://icbanq.com/P002319448)
   - 2채널의 제품을 사용할 것(5V 및 9V의 전원 공급 목적).
+- USB Blaster
+  - 왠만하면 [해당 링크](https://www.eleparts.co.kr/goods/view?no=436428)의 상품처럼 정품을 사용하는 것이 좋음.
+  - 기타 가품도 값싼 가격(3~4천원대)에 판매하고 있으나, 사용했을 때 정품보다 프로그램 업데이트 속도가 현저히 느린 것을 확인함.
 - FPGA(CoreEP4CE6)와 호환되는 프로그램(Quartus II Programmer)
   - [해당 사이트](https://www.intel.co.kr/content/www/kr/ko/software-kit/849770/intel-quartus-prime-lite-edition-design-software-version-24-1-for-windows.html)에서 다운로드 및 설치 가능함.
   - 해당 페이지 작성자가 사용한 버전: [13.1](https://www.intel.co.kr/content/www/kr/ko/software-kit/666221/intel-quartus-ii-web-edition-design-software-version-13-1-for-windows.html)
@@ -100,8 +103,17 @@
     - 해당 파일은 제1보드, 즉, top 보드로 활용됩니다. Secondary JIC 파일은 bottom 보드로 사용됩니다.
 4. 업데이트 이후 FPGA를 껐다가 다시 켜서 L4 부분의 LED가 깜박거리는지 확인하세요.
 5. FPGA를 PCB판에 설치한 후, 5볼트 레일에는 5V를, 18볼트 레일에는 9V를 공급하세요(이미지 참고).
-6. 오실로스코프에 프로브를 연결한 후 프로브에 있는 핀 2개로 트랜스듀서가 위치할 금속 패드를 접촉시켜서, 해당 부분 256개가 모두 4만 헤르츠(Hz), 9V peak-to-peak(Vpp)를 발생시키는지 체크하세요.
+6. 오실로스코프에 프로브를 연결한 후 프로브에 있는 핀 2개로 트랜스듀서가 위치할 금속 패드를 접촉시켜서, 해당 부분 256군데 모두에서 4만 헤르츠(Hz), 9V peak-to-peak(Vpp)를 발생되는지 체크하세요.
     - 발생하지 않는다면 해당 부분의 드라이버나 시프트 레지스터가 잘못 배치되었거나 부품 자체의 문제일 수 있습니다. 부품을 교체하거나 열풍기로 재납땜하여 재배치해야 합니다.
+
+### Tip. Quartus ii Programmer에서의 프로그램 업데이트 관련
+- Programmer에서 FPGA를 인식하지 못하는 경우가 있습니다.
+  - JTAG나 전원 케이블이 제대로 연결되었는지 확인하고, 그럼에도 문제가 발생할 경우 FPGA가 고장났을 가능성이 큽니다.
+
+### Tip. USB Blaster 관련
+- 정품 여부와 상관없이 인식이 되지 않는 문제가 발생할 수 있습니다.
+  - 이는 USB 드라이버를 수동으로 설치해야 해결 가능한 문제이므로, [해당 링크](https://velog.io/@webserver3315/Cyclone-IV-FPGA-Quartus-%EC%84%A4%EC%B9%98-%EB%B0%8F-USB-Blaster-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84-%EC%84%A4%EC%B9%98)를 참고하여 문제를 해결할 수 있습니다.
+  - 위 링크를 통해 문제가 해결되지 않는 경우, 별도로 구글링하여 문제를 해결해야 합니다.
 
 ## 5. 트랜스듀서 상태 확인 후 PCB 보드에 납땜하기
 

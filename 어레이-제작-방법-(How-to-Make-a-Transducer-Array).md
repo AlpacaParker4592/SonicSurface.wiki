@@ -93,7 +93,7 @@
 - [SonicSurface 레포지토리](https://github.com/upnalab/SonicSurface) 내 FPGAPrimaryNoCalib.jic 파일
   - [해당 링크](https://github.com/upnalab/SonicSurface/blob/main/Firmware/FPGAPrimaryNoCalib.jic)에서 내려받을 수 있음(단, 추후 제작을 위해 레포지토리를 통채로 내려받는 것을 추천함.).
 
-### 4-2. 절차([YouTube 영상](https://youtu.be/vAEZvYlUnEM)을 참고하면서 진행하는 것을 권장함)
+### 4-2. 절차([YouTube 영상](https://youtu.be/vAEZvYlUnEM?si=6aNibWrCSc8lPdN8&t=229)을 참고하면서 진행하는 것을 권장함)
 ![F6J4FD6KQUX6S5J](https://github.com/user-attachments/assets/99bae63b-c135-4d90-9184-9b8bcfba5368)|![F60R2PKKQUX6S5M](https://github.com/user-attachments/assets/471ccbfd-3cfb-4f2f-b745-b4455355d338)|![FZKYT30KQUX6S51](https://github.com/user-attachments/assets/7494e8ac-4e57-4d8b-b58f-f36b47081220)|
 ---|---|---|
 
@@ -106,7 +106,7 @@
 6. 오실로스코프에 프로브를 연결한 후 프로브에 있는 핀 2개로 트랜스듀서가 위치할 금속 패드를 접촉시켜서, 해당 부분 256군데 모두에서 4만 헤르츠(Hz), 9V peak-to-peak(Vpp)를 발생되는지 체크하세요.
     - 발생하지 않는다면 해당 부분의 드라이버나 시프트 레지스터가 잘못 배치되었거나 부품 자체의 문제일 수 있습니다. 부품을 교체하거나 열풍기로 재납땜하여 재배치해야 합니다.
 
-### Tip. Quartus ii Programmer에서의 프로그램 업데이트 관련
+### Tip. Quartus II Programmer에서의 프로그램 업데이트 관련
 - Programmer에서 FPGA를 인식하지 못하는 경우가 있습니다.
   - JTAG나 전원 케이블이 제대로 연결되었는지 확인하고, 그럼에도 문제가 발생할 경우 FPGA가 고장났을 가능성이 큽니다.
 

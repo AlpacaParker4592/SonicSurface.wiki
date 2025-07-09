@@ -3,7 +3,7 @@
   - 제작 절차마다 별도로 필요한 도구를 작성했습니다.
 - 구성품은 [별도 페이지(작성 예정)]()에서 구매 가능합니다.
   - 위 페이지에서 소개한 사이트는 실제로 구매하기 위해 접속한 사이트로, 다른 사이트에서도 구매 가능합니다.
-- 제작 과정은 UPNA Lab에서 업로드한 [instructables 페이지](https://www.instructables.com/SonicSurface-Phased-array-for-Levitation-Mid-air-T/)을 기반으로 작성되었습니다. 필요한 경우 동일 연구실에서 업로드한 [YouTube 영상](https://youtu.be/vAEZvYlUnEM)을 참고할 수 있습니다.
+- 제작 과정은 UPNA Lab에서 업로드한 [instructables 페이지](https://www.instructables.com/SonicSurface-Phased-array-for-Levitation-Mid-air-T/)을 기반으로 작성되었으며, 이미지 또한 해당 사이트의 것을 인용했습니다. 필요한 경우 동일 연구실에서 업로드한 [YouTube 영상](https://youtu.be/vAEZvYlUnEM)을 참고할 수 있습니다.
   - (구성품 외) 제작 과정별로 필요한 도구와 팁은 개인적으로 어레이를 제작한 경험을 더하여 작성되었습니다.
 ---
 # 제작 과정 

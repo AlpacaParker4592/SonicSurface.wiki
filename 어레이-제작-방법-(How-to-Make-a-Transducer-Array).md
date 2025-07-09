@@ -42,6 +42,8 @@
 - 멀티미터
 - 납땜용 열풍기
   - 부분적으로 납이 녹지 않았을 때 마저 녹이는 용도
+- 솔더윅
+  - 필요 이상으로 녹인 납을 제거하는 용도
 
 ### 2-2. 절차
 
@@ -49,9 +51,9 @@
 ---|---|
 
 1. 드라이버(발 개수 4x2개)를 PCB판에 올려놓으세요.
-    - 드라이버의 방향(구석의 홈이 파진 부분)은 PCB판에 표기된 방향과 일치해야 합니다.
+    - 드라이버의 방향(구석의 홈이 파진 부분)은 **PCB판에 표기된 방향과 일치**해야 합니다.
 2. 시프트 레지스터(발 개수 8x2개)를 PCB판에 올려놓으세요.
-    - 마찬가지로 드라이버의 방향(구석의 홈이 파진 부분)은 PCB판에 표기된 방향과 일치해야 합니다.
+    - 마찬가지로 드라이버의 방향(구석의 홈이 파진 부분)은 **PCB판에 표기된 방향과 일치**해야 합니다.
 3. 세라믹 캐퍼시터(양 옆이 금속 재질인 조그만 부품. instructables 사이트 참조)를 올려놓으세요.
     - 해당 부품은 극성에 상관없이 놓아도 됩니다.
 4. 위 세 부품을 올려놓았으면 조심스럽게 리플로우 오븐에 투입한 후 가열하세요.
@@ -64,9 +66,42 @@
 - 사용하는 오븐에 따라 부분적으로 땜납이 녹지 않을 수 있습니다. 이 경우 열풍기를 사용하여 마저 녹이거나 기판을 돌려가면서 다시 구워야 합니다.
 
 ## 3. Through-hole 부품 납땜하기
+### 3-1. 필요한 도구
+- 인두기 및 실납
+- 솔더윅
 
+### 3-2. 절차
+![FZH1U2OKQUX6S1M](https://github.com/user-attachments/assets/3ca89acb-617f-4c61-8eb0-b248e49e19df)
+
+1. FPGA 헤더 커넥터(2x22), 파워 레일 커넥터(2x2), 포트 커넥터(3x2), DC 배럴을 배치하고 인두기로 납땜하세요.
 
 ## 4. FPGA에 프로그램 설치 후 채널 확인하기
+### 4-1. 필요한 도구
+- 오실로스코프, 프로브
+  - 오실로스코프는 추후 캘리브레이션 과정을 위해 2채널 이상의 제품을 사용할 것.
+  - 프로브는 2개 구매 필요(현 과정에서는 1개 필요. 2개는 추후 캘리브레이션 과정에서 사용됨.)
+- 파워 서플라이
+  - [예시 제품 링크](https://icbanq.com/P002319448)
+  - 2채널의 제품을 사용할 것(5V 및 9V의 전원 공급 목적).
+- FPGA(CoreEP4CE6)와 호환되는 프로그램(Quartus II Programmer)
+  - [해당 사이트](https://www.intel.co.kr/content/www/kr/ko/software-kit/849770/intel-quartus-prime-lite-edition-design-software-version-24-1-for-windows.html)에서 다운로드 및 설치 가능함.
+  - 해당 페이지 작성자가 사용한 버전: [13.1](https://www.intel.co.kr/content/www/kr/ko/software-kit/666221/intel-quartus-ii-web-edition-design-software-version-13-1-for-windows.html)
+  - 유의사항: 추후 캘리브레이션 과정에서 Programmer 외 다른 프로그램도 사용해야 하므로 Multiple Download를 할 것.
+- [SonicSurface 레포지토리](https://github.com/upnalab/SonicSurface) 내 FPGAPrimaryNoCalib.jic 파일
+  - [해당 링크](https://github.com/upnalab/SonicSurface/blob/main/Firmware/FPGAPrimaryNoCalib.jic)에서 내려받을 수 있음(단, 추후 제작을 위해 레포지토리를 통채로 내려받는 것을 추천함.).
+
+### 4-2. 절차([YouTube 영상](https://youtu.be/vAEZvYlUnEM)을 참고하면서 진행하는 것을 권장함)
+![F6J4FD6KQUX6S5J](https://github.com/user-attachments/assets/99bae63b-c135-4d90-9184-9b8bcfba5368)|![F60R2PKKQUX6S5M](https://github.com/user-attachments/assets/471ccbfd-3cfb-4f2f-b745-b4455355d338)|![FZKYT30KQUX6S51](https://github.com/user-attachments/assets/7494e8ac-4e57-4d8b-b58f-f36b47081220)|
+---|---|---|
+
+1. (FPGA에 동봉된) 파워 케이블과 JIC 케이블을 FPGA와 컴퓨터에 연결하세요.
+2. Quartus II Programmer를 실행한 후 FPGA가 연결되는지 확인하세요.
+3. Github 레포지토리에서 제공하는 `primaryNoCalib.jic` 파일을 선택한 후 Start 버튼을 클릭하여 FPGA에 프로그램을 업데이트하세요.
+    - 해당 파일은 제1보드, 즉, top 보드로 활용됩니다. Secondary JIC 파일은 bottom 보드로 사용됩니다.
+4. 업데이트 이후 FPGA를 껐다가 다시 켜서 L4 부분의 LED가 깜박거리는지 확인하세요.
+5. FPGA를 PCB판에 설치한 후, 5볼트 레일에는 5V를, 18볼트 레일에는 9V를 공급하세요(이미지 참고).
+6. 오실로스코프에 프로브를 연결한 후 프로브에 있는 핀 2개로 트랜스듀서가 위치할 금속 패드를 접촉시켜서, 해당 부분 256개가 모두 4만 헤르츠(Hz), 9V peak-to-peak(Vpp)를 발생시키는지 체크하세요.
+    - 발생하지 않는다면 해당 부분의 드라이버나 시프트 레지스터가 잘못 배치되었거나 부품 자체의 문제일 수 있습니다. 부품을 교체하거나 열풍기로 재납땜하여 재배치해야 합니다.
 
 ## 5. 트랜스듀서 상태 확인 후 PCB 보드에 납땜하기
 

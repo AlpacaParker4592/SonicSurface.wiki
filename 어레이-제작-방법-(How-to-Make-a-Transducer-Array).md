@@ -188,7 +188,7 @@
 3. Quartus II 프로그램을 실행한 다음 `QuardruffleBuffer.qdf`를 로드하여 스크린샷과 같이 나오는지 확인하세요.
     - 레포지토리 내 `SonicSurface/Firmware/FPGA primary/QuardruffleBuffer.qdf` 경로에 존재합니다.
 4. `Distribute` 패널을 더블 클릭한 다음, `0,0,0, ...` 부분을 2에서 복사한 숫자 배열로 덮어씌우세요.
-5. 컴파일 버튼(▶)을 눌러 파일에서 변경한 부분을 반영한 다음, 상단 메뉴 중 `File` > `Convert Programming Files...`을 눌러 sof 파일을 생성하세요.
+5. 컴파일 버튼(▶)을 눌러 `.sof` 파일을 생성한 다음, 상단 메뉴 중 `File` > `Convert Programming Files...`을 클릭하세요.
 6. `Programming file type:`을 `JTAG Indirect Configuration File (.jic)`으로, `Configuration device: `를 `EPSC16`으로 설정하세요. 그런 다음, 하단 우측의 `Add Device...` 버튼을 눌러 `cyclone IV E, EP4CE6` 기기를 추가하세요. SOF Data 항목에서 `Add File...` 버튼을 누른 후 아까 생성했던 sof 파일을 추가하세요.
 7. `Generate` 버튼을 눌러 `output_file.jic` 파일을 생성하세요.
 8. 생성한 JIC 파일을 4번 절차에서 진행했던 대로 업데이트하면 됩니다.

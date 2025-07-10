@@ -179,6 +179,7 @@
 #### 6-2-Extra. 절차 3: 조정한 파일에서 추출한 데이터로 FPGA 업데이트하기
 - 해당 과정은 건너뛰어도 되지만, 페이지 저자의 의견으로는 진행하는 것을 **강력히 권장**합니다.
   - NetBeans 프로그램을 사용하면서 실수로라도 특정 키를 클릭하면 조정한 배열이 초기화되는 문제가 발생합니다. 따라서 트랜스듀서 조정 후 펌웨어에 업데이트하는 것이 가장 좋습니다.
+
 ![](https://github.com/user-attachments/assets/2ce3289d-3339-45f8-95f0-10eaf6055a2c)|![](https://github.com/user-attachments/assets/0078acb4-d38f-4f59-9daf-a48ba340e5d9)|
 ---|---|
 

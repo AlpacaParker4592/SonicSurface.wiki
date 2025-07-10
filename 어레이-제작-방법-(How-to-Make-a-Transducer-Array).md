@@ -151,7 +151,7 @@
 - 오실로스코프, 프로브 2개
 - 파워 서플라이
 
-### 6-2. 절차
+### 6-2. 절차(절차 3개 모두 YouTube 영상 참고하면서 진행하는 것을 권장함)
 #### 6-2-1. 절차 1: 캘리브레이션 전 소프트웨어 세팅하기
 ![FQHPICYKQUX6SJR](https://github.com/user-attachments/assets/ac9ece49-49e9-4d5f-b264-0b44fc73322d)|![F866CPZKQUX6SJT](https://github.com/user-attachments/assets/00c18559-6164-4817-b940-5b1395c4f443)|
 ---|---|
@@ -164,8 +164,33 @@
 4. `Trans` 탭을 클릭한 다음 `Select All` 버튼을 누르거나 단축키 `A`를 클릭하여 트랜스듀서를 모두 선택하세요. 이후 `W` 버튼을 눌러 트랜스듀서를 켜세요.
     - 이때 파워 서플라이(9V)에 표시된 전류 수치가 변화하면 다음 단계로 진행하길 바랍니다.
 
+#### 6-2-2. 절차 2: 트랜스듀서별로 캘리브레이팅하기
+![](https://github.com/user-attachments/assets/5544c9b2-7e1b-43d2-83a6-c49270c1103a)|![](https://github.com/user-attachments/assets/a3583055-2361-443b-8eb1-d2be3f874c37)|
+---|---|
+![](https://github.com/user-attachments/assets/201f42ae-01f6-4161-8516-6b48b5b43b19)|![](https://github.com/user-attachments/assets/fc2f9b90-707a-48ae-946d-3335eeb032e2)|
 
-#### 6-2-2-. 절차 2: 트랜스듀서별로 캘리브레이팅하기
+1. 오실로스코프 중 한 채널은 D 포트와 GND(그라운드)에 연결하여 참조 신호(reference signal, 그림에서는 사각형 하늘색 파동)가 나오는지 확인하세요. 다른 채널은 여분의 트랜스듀서에 연결하세요.
+2. Ultraino 소프트웨어에서 첫 트랜스듀서를 켠 다음, 오실로스코프에 연결된 트랜스듀서를 그 위에 올려놓아 사인파(그림에서는 노란색 파동)가 나오는지 확인하세요.
+    - 파동이 확인되지 않으면 트랜스듀서 또는 드라이버, 시프트 레지스터에 문제가 있을 수 있습니다. 부품 교체, 재납땜 등으로 해결하길 바랍니다.
+3. 이후 `H`(앞으로 이동), `J`(뒤로 이동), `K`(180도 변경) 키를 눌러 phase delay를 조정합니다.
+4. 같은 방법으로 256개 모두 phase delay를 조정합니다.
+    - `M` 키를 눌러 다음 트랜스듀서로 이동할 수 있습니다.
+
+#### 6-2-Extra. 절차 3: 조정한 파일에서 추출한 데이터로 FPGA 업데이트하기
+- 해당 과정은 건너뛰어도 되지만, 페이지 저자의 의견으로는 진행하는 것을 **강력히 권장**합니다.
+  - NetBeans 프로그램을 사용하면서 실수로라도 특정 키를 클릭하면 조정한 배열이 초기화되는 문제가 발생합니다. 따라서 트랜스듀서 조정 후 펌웨어에 업데이트하는 것이 가장 좋습니다.
+![](https://github.com/user-attachments/assets/2ce3289d-3339-45f8-95f0-10eaf6055a2c)|![](https://github.com/user-attachments/assets/0078acb4-d38f-4f59-9daf-a48ba340e5d9)|
+---|---|
+
+1. 트랜스듀서를 모두 조정했다면, 상단의 `Transducers` > `Assignment`를 클릭하여 설정창을 여세요.
+2. `phase` 부분에서 `Set` 버튼을 클릭한 후, `Export` 버튼을 클릭하여 숫자 배열이 나오는 것을 확인하세요.
+3. Quartus II 프로그램을 실행한 다음 `QuardruffleBuffer.qdf`를 로드하여 스크린샷과 같이 나오는지 확인하세요.
+    - 레포지토리 내 `SonicSurface/Firmware/FPGA primary/QuardruffleBuffer.qdf` 경로에 존재합니다.
+4. `Distribute` 패널을 더블 클릭한 다음, `0,0,0, ...` 부분을 2에서 복사한 숫자 배열로 덮어씌우세요.
+5. 컴파일 버튼(▶)을 눌러 파일에서 변경한 부분을 반영한 다음, 상단 메뉴 중 `File` > `Convert Programming Files...`을 눌러 sof 파일을 생성하세요.
+6. `Programming file type:`을 `JTAG Indirect Configuration File (.jic)`으로, `Configuration device: `를 `EPSC16`으로 설정하세요. 그런 다음, 하단 우측의 `Add Device...` 버튼을 눌러 `cyclone IV E, EP4CE6` 기기를 추가하세요. SOF Data 항목에서 `Add File...` 버튼을 누른 후 아까 생성했던 sof 파일을 추가하세요.
+7. `Generate` 버튼을 눌러 `output_file.jic` 파일을 생성하세요.
+8. 생성한 JIC 파일을 4번 절차에서 진행했던 대로 업데이트하면 됩니다.
 
 
 ## 7. 단일 보드 공중부양 체크하기

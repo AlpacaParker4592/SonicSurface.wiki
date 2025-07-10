@@ -143,6 +143,20 @@
 - 원문 매뉴얼에서는 트랜스듀서 납땜 이후 전원 연결 시 5V와 9V 레일에 각각 0.1A와 0.9A의 전류가 흐르는지 확인하라는 문구가 있습니다. 해당 수치만큼의 전류가 나오지 않더라도 (0.001A 등이 아닌) 유의미한 값이 나오면 다음 과정으로 넘어가도 됩니다. 
 
 ## 6. 캘리브레이션(트랜스듀서별 phase delay 조정하기)
+### 6-1. 필요한 도구
+- [Apache NetBeans](https://netbeans.apache.org/front/main/index.html) 소프트웨어
+  - Ultraino 소프트웨어 구동용 프로그램
+- [Ultraino](https://github.com/asiermarzo/Ultraino) 소프트웨어
+  - 실행 전 [JDK 11](https://www.oracle.com/java/technologies/downloads/#java11)을 설치할 것
+- 오실로스코프, 프로브 2개
+- 파워 서플라이
+
+### 6-2. 절차
+#### 6-2-1. 절차 1: 캘리브레이션 전 소프트웨어 세팅하기
+
+
+#### 6-2-2-. 절차 2: 트랜스듀서별로 캘리브레이팅하기
+
 
 ## 7. 단일 보드 공중부양 체크하기
 

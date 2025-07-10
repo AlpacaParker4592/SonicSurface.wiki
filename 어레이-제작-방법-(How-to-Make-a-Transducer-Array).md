@@ -153,6 +153,16 @@
 
 ### 6-2. 절차
 #### 6-2-1. 절차 1: 캘리브레이션 전 소프트웨어 세팅하기
+![FQHPICYKQUX6SJR](https://github.com/user-attachments/assets/ac9ece49-49e9-4d5f-b264-0b44fc73322d)|![F866CPZKQUX6SJT](https://github.com/user-attachments/assets/00c18559-6164-4817-b940-5b1395c4f443)|
+---|---|
+
+1. 아두이노 나노를 이용하여 기판 컴퓨터와 연결하세요. 동시에 파워 서플라이(9V)와도 연결되어 있어야 합니다.
+    - 이미 아두이노로 연결된 상태이므로 5V 파워 레일은 연결하지 않아도 됩니다.
+2. Ultraino 소프트웨어 실행 후 레포지토리 내 [`emptyboard.xml.gz`](https://github.com/upnalab/SonicSurface/blob/main/Simulations/emptyboard.xml.gz) 파일을 로드하세요.
+    - 압축을 풀지 말고 로드하세요.
+3. 파일 로드 후, `devices` 탭에서 `chainnedFPGA`를 선택하세요. 그 다음 `Connect` 버튼을 클릭하여 연결하세요.
+4. `Trans` 탭을 클릭한 다음 `Select All` 버튼을 누르거나 단축키 `A`를 클릭하여 트랜스듀서를 모두 선택하세요. 이후 `W` 버튼을 눌러 트랜스듀서를 켜세요.
+    - 이때 파워 서플라이(9V)에 표시된 전류 수치가 변화하면 다음 단계로 진행하길 바랍니다.
 
 
 #### 6-2-2-. 절차 2: 트랜스듀서별로 캘리브레이팅하기

@@ -90,8 +90,8 @@
   - [해당 사이트](https://www.intel.co.kr/content/www/kr/ko/software-kit/849770/intel-quartus-prime-lite-edition-design-software-version-24-1-for-windows.html)에서 다운로드 및 설치 가능함.
   - 해당 페이지 작성자가 사용한 버전: [13.1](https://www.intel.co.kr/content/www/kr/ko/software-kit/666221/intel-quartus-ii-web-edition-design-software-version-13-1-for-windows.html)
   - 유의사항: 추후 캘리브레이션 과정에서 Programmer 외 다른 프로그램도 사용해야 하므로 Multiple Download를 할 것.
-- [SonicSurface 레포지토리](https://github.com/upnalab/SonicSurface) 내 FPGAPrimaryNoCalib.jic 파일
-  - [해당 링크](https://github.com/upnalab/SonicSurface/blob/main/Firmware/FPGAPrimaryNoCalib.jic)에서 내려받을 수 있음(단, 추후 제작을 위해 레포지토리를 통채로 내려받는 것을 추천함.).
+- [SonicSurface 레포지토리](https://github.com/AlpacaParker4592/SonicSurface) 내 FPGAPrimaryNoCalib.jic 파일
+  - [해당 링크](https://github.com/AlpacaParker4592/SonicSurface/blob/main/Firmware/FPGAPrimaryNoCalib.jic)에서 내려받을 수 있음(단, 추후 제작을 위해 레포지토리를 통채로 내려받는 것을 추천함.).
 
 ### 4-2. 절차([YouTube 영상](https://youtu.be/vAEZvYlUnEM?si=6aNibWrCSc8lPdN8&t=229)을 참고하면서 진행하는 것을 권장함)
 ![F6J4FD6KQUX6S5J](https://github.com/user-attachments/assets/99bae63b-c135-4d90-9184-9b8bcfba5368)|![F60R2PKKQUX6S5M](https://github.com/user-attachments/assets/471ccbfd-3cfb-4f2f-b745-b4455355d338)|![FZKYT30KQUX6S51](https://github.com/user-attachments/assets/7494e8ac-4e57-4d8b-b58f-f36b47081220)|
@@ -128,7 +128,7 @@
 ![FU5DNWEKQUX6SAU](https://github.com/user-attachments/assets/94dad02b-eb98-49b2-bff9-cd814a53de26)|![FIQ01YYKQUX6SAZ](https://github.com/user-attachments/assets/c3878056-4479-4c1c-b35d-e211fe5b7198)|
 ---|---|
 
-1. 3D 프린터나 레이저 커팅기로 [레포지토리 내에 포함된 스페이서](https://github.com/upnalab/SonicSurface/tree/main/Mech/spacer)를 준비하세요.
+1. 3D 프린터나 레이저 커팅기로 [레포지토리 내에 포함된 스페이서](https://github.com/AlpacaParker4592/SonicSurface/tree/main/Mech/spacer)를 준비하세요.
     - 트랜스듀서의 높이를 균일하게 하는 데 필요합니다.
 2. 트랜스듀서를 납땜하세요. 납땜 전 접착제로 스페이서를 기판에 붙여도 됩니다.
 3. 트랜스듀서 납땜 후, 기판에 5볼트와 9볼트 전원을 연결하세요. 이후, 오실로스코프로 트랜스듀서 256개 모두 초음파가 발생하는지 확인하세요.
@@ -158,7 +158,7 @@
 
 1. 아두이노 나노를 이용하여 기판 컴퓨터와 연결하세요. 동시에 파워 서플라이(9V)와도 연결되어 있어야 합니다.
     - 이미 아두이노로 연결된 상태이므로 5V 파워 레일은 연결하지 않아도 됩니다.
-2. Ultraino 소프트웨어 실행 후 레포지토리 내 [`emptyboard.xml.gz`](https://github.com/upnalab/SonicSurface/blob/main/Simulations/emptyboard.xml.gz) 파일을 로드하세요.
+2. Ultraino 소프트웨어 실행 후 레포지토리 내 [`emptyboard.xml.gz`](https://github.com/AlpacaParker4592/SonicSurface/blob/main/Simulations/emptyboard.xml.gz) 파일을 로드하세요.
     - 압축을 풀지 말고 로드하세요.
 3. 파일 로드 후, `devices` 탭에서 `chainnedFPGA`를 선택하세요. 그 다음 `Connect` 버튼을 클릭하여 연결하세요.
 4. `Trans` 탭을 클릭한 다음 `Select All` 버튼을 누르거나 단축키 `A`를 클릭하여 트랜스듀서를 모두 선택하세요. 이후 `W` 버튼을 눌러 트랜스듀서를 켜세요.
@@ -220,16 +220,16 @@
 - Ultraino 소프트웨어
 - 파워 서플라이
 - 어레이 지지대(알루미늄, 플라스틱 등)
-  - 3D 프린터로 [지지대](https://github.com/upnalab/SonicSurface/tree/main/Mech/two%20arrays%20support)를 인쇄하거나 알루미늄 지지대와 MDF 판자 등을 이용하여 지지대를 만드세요.
+  - 3D 프린터로 [지지대](https://github.com/AlpacaParker4592/SonicSurface/tree/main/Mech/two%20arrays%20support)를 인쇄하거나 알루미늄 지지대와 MDF 판자 등을 이용하여 지지대를 만드세요.
   - 페이지 필자는 후자를 추천합니다.
 
 ### 8-2. 절차
 ![](https://github.com/user-attachments/assets/7aa9e48f-980e-4a5d-85bb-344b78f3dd9a)|![](https://github.com/user-attachments/assets/6d087aff-d139-444e-94fe-24c26c4549cc)|
 ---|---|
 
-1. Bottom 보드로 쓸 어레이를 하나 더 만드세요. 단, FPGA에는 [Secondary 파일](https://github.com/upnalab/SonicSurface/blob/main/Firmware/FPGASecondaryNoCalib.jic)을 업로드해야 합니다.
+1. Bottom 보드로 쓸 어레이를 하나 더 만드세요. 단, FPGA에는 [Secondary 파일](https://github.com/AlpacaParker4592/SonicSurface/blob/main/Firmware/FPGASecondaryNoCalib.jic)을 업로드해야 합니다.
 2. 6-2-1 절차대로 Ultraino 소프트웨어를 실행하되, `emptyboard.xml.gz` 대신 [`twoOpposedArrays.xml.gz
-`](https://github.com/upnalab/SonicSurface/blob/main/Simulations/twoOpposedArrays.xml.gz)을 로드하세요.
+`](https://github.com/AlpacaParker4592/SonicSurface/blob/main/Simulations/twoOpposedArrays.xml.gz)을 로드하세요.
 3. 파워 서플라이를 통해 좌측 그림처럼 연결한 보드가 잘 작동되는지 확인하길 바랍니다.
     - `T`: Top쪽 어레이 선택, `B`: Bottom쪽 어레이 선택, `W`: 스위치 ON, `S`: 스위치 OFF
 4. 시험삼아 부양 포인트 4개를 생성한 후, EPS 파티클을 해당 지점에 위치시키세요.

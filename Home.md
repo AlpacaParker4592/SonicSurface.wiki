@@ -31,8 +31,8 @@ SonicSurface 관련 위키입니다.
 - [공중 촉각을 구현할 때 사용한 코드](https://github.com/AlpacaParker4592/SonicSurface/blob/main/ControlSoftware/Python/TestBeamStearingWithAudibleMod.py)와 동일한 코드를 사용함으로써 편방향 스피커를 구현 가능합니다.
   - 공중 촉각 구현과 동일하게 초음파 변조 기술을 응용하여 구현되었습니다.
 
-# 준비물
-- 작성 예정
+# 필요한 재료
+작성 예정
 
 # How to Make
 [사이드바의 "어레이 제작 방법"](https://github.com/AlpacaParker4592/SonicSurface/wiki/%EC%96%B4%EB%A0%88%EC%9D%B4-%EC%A0%9C%EC%9E%91-%EB%B0%A9%EB%B2%95-(How-to-Make-a-Transducer-Array))을 참조하시길 바랍니다.

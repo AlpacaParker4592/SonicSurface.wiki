@@ -25,7 +25,7 @@
 3. 보드 위에 스텐실을 올려서 납땜할 공간과 맞춘 뒤, 스프레드를 도포하세요.
     - 스텐실도 별도로 테이핑하는 것을 추천드립니다.
 4. 스프레드 도포 후 스텐실을 제거해주세요.
-    - 추후 재사용할 경우 스텐실에 묻은 잔여물을 제거하시길 바랍니다.
+    - 추후 재사용할 경우 스텐실에 묻은 잔여물을 제거하길 바랍니다.
 
 ### TIP. 스프레드 도포 관련
 - 스텐실은 중간에 휘는 부분이 없도록 최대한 평평하게 고정해야 합니다.
@@ -57,7 +57,7 @@
 3. 세라믹 캐퍼시터(양 옆이 금속 재질인 조그만 부품. instructables 사이트 참조)를 올려놓으세요.
     - 해당 부품은 극성에 상관없이 놓아도 됩니다.
 4. 위 세 부품을 올려놓았으면 조심스럽게 리플로우 오븐에 투입한 후 가열하세요.
-    - 오븐을 처음 사용하시는 분들은 유튜브 영상 등을 참고하시길 바랍니다. [예시 링크](https://youtu.be/cOWNIbI-wgU?si=L5c-tgHVvmKnVN4B)
+    - 오븐을 처음 사용하시는 분들은 유튜브 영상 등을 참고하길 바랍니다. [예시 링크](https://youtu.be/cOWNIbI-wgU?si=L5c-tgHVvmKnVN4B)
 5. 땜납이 충분히 녹을 정도로 가열한 이후, 멀티미터로 세라믹 캐퍼시터의 양 옆(정확히는 캐퍼시터가 위치한 금속 패드) 192군데에서 쇼트가 일어나는지 확인하세요.
     - 쇼트가 일어나면 열풍기 등을 사용하여 스프레드를 마저 녹이거나 부품을 재납땜해야 합니다.
 
@@ -151,7 +151,7 @@
 - 오실로스코프, 프로브 2개
 - 파워 서플라이
 
-### 6-2. 절차(절차 3개 모두 YouTube 영상 참고하면서 진행하는 것을 권장함)
+### 6-2. 절차(절차 3개 모두 [YouTube 영상](https://youtu.be/vAEZvYlUnEM?si=MZOXNF9sZjt9mMDg&t=364)을 참고하면서 진행하는 것을 권장함)
 #### 6-2-1. 절차 1: 캘리브레이션 전 소프트웨어 세팅하기
 ![FQHPICYKQUX6SJR](https://github.com/user-attachments/assets/ac9ece49-49e9-4d5f-b264-0b44fc73322d)|![F866CPZKQUX6SJT](https://github.com/user-attachments/assets/00c18559-6164-4817-b940-5b1395c4f443)|
 ---|---|
@@ -191,9 +191,46 @@
 5. 컴파일 버튼(▶)을 눌러 `.sof` 파일을 생성한 다음, 상단 메뉴 중 `File` > `Convert Programming Files...`을 클릭하세요.
 6. `Programming file type:`을 `JTAG Indirect Configuration File (.jic)`으로, `Configuration device: `를 `EPSC16`으로 설정하세요. 그런 다음, 하단 우측의 `Add Device...` 버튼을 눌러 `cyclone IV E, EP4CE6` 기기를 추가하세요. SOF Data 항목에서 `Add File...` 버튼을 누른 후 아까 생성했던 sof 파일을 추가하세요.
 7. `Generate` 버튼을 눌러 `output_file.jic` 파일을 생성하세요.
-8. 생성한 JIC 파일을 4번 절차에서 진행했던 대로 업데이트하면 됩니다.
+8. 생성한 JIC 파일을 4번 절차에서 진행했던 대로 업데이트합니다.
 
 
 ## 7. 단일 보드 공중부양 체크하기
+### 7-1. 필요한 도구
+- Apache NetBeans 소프트웨어
+- Ultraino 소프트웨어
+- 파워 서플라이
+
+### 7-2. 절차
+![](https://github.com/user-attachments/assets/a0e8d288-aca9-455d-bb89-3390df58a766)|![](https://github.com/user-attachments/assets/dc169907-13cf-42a7-88d3-99e11919874f)|
+---|---|
+
+1. 보드를 16cm 정도로 높이세요. 6-2-1 절차대로 Ultraino 소프트웨어를 실행한 후, 0.16m(16cm) 높이에 슬라이스를 추가하세요.
+    - 보드 1개만으로도 파티클(EPS 입자)을 공중에 띄울 수 있습니다.
+    - 슬라이스 추가 이전에 기기를 연결하세요.
+2. 슬라이스를 클릭한 후, 아무 지점이나 클릭하여 파티클을 부양하는 지점을 형성하세요.
+3. 지점에 EPS 입자를 위치시켜 공중에 띄워지는지 확인하세요.
+    - YouTube 영상에서는 입자 여러 개를 띄워 동시에 이동시킬 수 있으니 참고하길 바랍니다.
+
 
 ## 8. 이중 보드 공중부양 체크하기
+- 보드 2개로 공중부양 가능하며, 보드 1개보다 위치를 더 정확히 잡을 수 있습니다.
+
+### 8-1. 필요한 도구
+- Apache NetBeans 소프트웨어
+- Ultraino 소프트웨어
+- 파워 서플라이
+- 어레이 지지대(알루미늄, 플라스틱 등)
+  - 3D 프린터로 [지지대](https://github.com/upnalab/SonicSurface/tree/main/Mech/two%20arrays%20support)를 인쇄하거나 알루미늄 지지대와 MDF 판자 등을 이용하여 지지대를 만드세요.
+  - 페이지 필자는 후자를 추천합니다.
+
+### 8-2. 절차
+![](https://github.com/user-attachments/assets/7aa9e48f-980e-4a5d-85bb-344b78f3dd9a)|![](https://github.com/user-attachments/assets/6d087aff-d139-444e-94fe-24c26c4549cc)|
+---|---|
+
+1. Bottom 보드로 쓸 어레이를 하나 더 만드세요. 단, FPGA에는 [Secondary 파일](https://github.com/upnalab/SonicSurface/blob/main/Firmware/FPGASecondaryNoCalib.jic)을 업로드해야 합니다.
+2. 6-2-1 절차대로 Ultraino 소프트웨어를 실행하되, `emptyboard.xml.gz` 대신 [`twoOpposedArrays.xml.gz
+`](https://github.com/upnalab/SonicSurface/blob/main/Simulations/twoOpposedArrays.xml.gz)을 로드하세요.
+3. 파워 서플라이를 통해 좌측 그림처럼 연결한 보드가 잘 작동되는지 확인하길 바랍니다.
+    - `T`: Top쪽 어레이 선택, `B`: Bottom쪽 어레이 선택, `W`: 스위치 ON, `S`: 스위치 OFF
+4. 시험삼아 부양 포인트 4개를 생성한 후, EPS 파티클을 해당 지점에 위치시키세요.
+    - 길이 파악을 위해 자를 사용해도 됩니다. 소프트웨어를 조작하여 해당 파티클이 3D 상에서 잘 움직이는지 확인하세요.

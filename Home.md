@@ -27,7 +27,7 @@ SonicSurface 관련 위키입니다.
 
 ## 3. 편방향 스피커(Parametric Speaker)
 
-- 스피커가 향하는 방향 외에는 소리가 들리지 않도록 하는 기능입니다.
+- 스피커가 향하는 방향 외에는 소리가 들리지 않도록 하는 기능입니다([YouTube 검색 결과 참조](https://www.youtube.com/results?search_query=Parametric+Speaker)).
 - [공중 촉각을 구현할 때 사용한 코드](https://github.com/AlpacaParker4592/SonicSurface/blob/main/ControlSoftware/Python/TestBeamStearingWithAudibleMod.py)와 동일한 코드를 사용함으로써 편방향 스피커를 구현 가능합니다.
   - 공중 촉각 구현과 동일하게 초음파 변조 기술을 응용하여 구현되었습니다.
 

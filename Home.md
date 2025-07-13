@@ -32,7 +32,7 @@ SonicSurface 관련 위키입니다.
   - 공중 촉각 구현과 동일하게 초음파 변조 기술을 응용하여 구현되었습니다.
 
 # 필요한 재료
-작성 예정
+[사이드바의 "필요한 재료, 최소 개수 및 예시 링크"](https://github.com/AlpacaParker4592/SonicSurface/wiki/%ED%95%84%EC%9A%94%ED%95%9C-%EC%9E%AC%EB%A3%8C,-%EC%B5%9C%EC%86%8C-%EA%B0%9C%EC%88%98-%EB%B0%8F-%EC%98%88%EC%8B%9C-%EB%A7%81%ED%81%AC) 문서를 참조하시길 바랍니다.
 
 # How to Make
 [사이드바의 "어레이 제작 방법"](https://github.com/AlpacaParker4592/SonicSurface/wiki/%EC%96%B4%EB%A0%88%EC%9D%B4-%EC%A0%9C%EC%9E%91-%EB%B0%A9%EB%B2%95-(How-to-Make-a-Transducer-Array))을 참조하시길 바랍니다.
